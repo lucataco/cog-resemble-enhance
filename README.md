@@ -16,3 +16,8 @@ Run prediction:
 
     cog predict -i input_audio=@demo.mp3
 
+## License
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+The model weights are not covered by this license. [ResembleAI/resemble-enhance](https://huggingface.co/ResembleAI/resemble-enhance) is released under the [MIT](https://github.com/resemble-ai/resemble-enhance/blob/main/LICENSE) license.
